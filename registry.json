@@ -119,6 +119,20 @@
       "built_from": [],
       "stages": {},
       "notes": "Split from automation-init (2026-11-22): journey step 12, run the tests in Azure Pipelines. Proposed to come after P-1's first success."
+    },
+    {
+      "id": "F-008",
+      "name": "product-diagrams",
+      "type": "skill",
+      "release": "TBD",
+      "doc": "docs/features/F-008-product-diagrams/README.md",
+      "problems": [
+        "P-2"
+      ],
+      "built_from": [],
+      "stages": {},
+      "notes": "Proposed by mabdel130 (2026-12-18): a standard set of formally named diagrams to understand any product, each turned into numbered test points, plus a prioritised start list. A draft skill and trigger evals exist (plugin/skills/product-diagrams, plugin/evals/F-008-product-diagrams). Not started: WIP limit (F-001, F-005 in progress). Placement (own feature, part of F-003, or a separate plugin) is the owner's call.",
+      "path": "plugin/skills/product-diagrams"
     }
   ],
   "workflows": [

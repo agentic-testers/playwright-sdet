@@ -1,0 +1,16 @@
+schema_version: "1.1"
+name: f-008-03-not-for-one-specified-diagram
+description: "Doesn't start when the user dictates one diagram completely."
+tags: [F-008, test-analysis]
+runs: 3
+execution:
+  prompt: "Draw this as a Mermaid sequence diagram: Browser sends POST /login to API, API queries UserDB, UserDB returns the user, API returns 200 with a token."
+  max_turns: 15
+  allowed_tools: [Read, Glob, Grep, Skill, Bash, Write, Edit]
+graders:
+  - name: skill-not-fired
+    type: tool_used
+    tool: 'Skill'
+    input_match: '"skill"\s*:\s*"(?:[\w-]+:)?product-diagrams"'
+    min: 0
+    max: 0

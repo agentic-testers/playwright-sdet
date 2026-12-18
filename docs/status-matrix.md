@@ -8,6 +8,7 @@ The feature board. ✅ approved, 🟡 draft, ❌ not started. A feature's stage 
 |----|---------|------|---------|---|---|---|---|---|---|---|-------|
 | F-004 | quality-review | skill | TBD | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | Problem: not-started |
 | F-007 | ci-pipeline | command | TBD | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | Problem: not-started |
+| F-008 | [product-diagrams](features/F-008-product-diagrams/README.md) | skill | TBD | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | Problem: not-started |
 | F-001 | [tool-setup](features/F-001-tool-setup/README.md) | skill | v0.1 | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 | ❌ | Build: draft |
 | F-002 | automation-run | command | v0.1 | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | Problem: not-started |
 | F-003 | test-design-basics | skill | v0.1 | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | Problem: not-started |
@@ -16,7 +17,7 @@ The feature board. ✅ approved, 🟡 draft, ❌ not started. A feature's stage 
 
 ## By stage
 
-- Problem: 5
+- Problem: 6
 - Build: 2
 
 In progress now: 2 (F-001, F-005)
@@ -26,7 +27,7 @@ In progress now: 2 (F-001, F-005)
 | Problem | Persona | Features |
 |---------|---------|----------|
 | P-1 | [Manual QA starting automation](personas/manual-qa.md) | F-001, F-005, F-006, F-007 |
-| P-2 | [Manual QA starting automation](personas/manual-qa.md) | F-003 |
+| P-2 | [Manual QA starting automation](personas/manual-qa.md) | F-003, F-008 |
 | P-3 | [Manual QA starting automation](personas/manual-qa.md) | F-003, F-006 |
 | P-4 | [Manual QA starting automation](personas/manual-qa.md) | F-002 |
 | P-5 | [Manual QA starting automation](personas/manual-qa.md) | F-004, F-006 |

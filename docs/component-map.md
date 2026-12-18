@@ -12,4 +12,4 @@ Border: green = ready or released, yellow = in progress, dashed = not started.
 
 Features nothing uses and no workflow includes.
 
-None.
+- F-008 product-diagrams (skill)
