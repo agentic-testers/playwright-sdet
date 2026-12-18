@@ -44,6 +44,7 @@ Generated from `registry.json`.
 | P-1 | F-006 project-structure | Problem: not-started |
 | P-1 | F-007 ci-pipeline | Problem: not-started |
 | P-2 | F-003 test-design-basics | Problem: not-started |
+| P-2 | [F-008 product-diagrams](../features/F-008-product-diagrams/README.md) | Problem: not-started |
 | P-3 | F-003 test-design-basics | Problem: not-started |
 | P-3 | F-006 project-structure | Problem: not-started |
 | P-4 | F-002 automation-run | Problem: not-started |
